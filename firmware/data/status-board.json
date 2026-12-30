@@ -1,0 +1,54 @@
+{
+  "today": [
+    {
+      "task": "Review SPI refresh timing log",
+      "done": true
+    },
+    {
+      "task": "Verify SHT40 and RX8130CE boot readout",
+      "done": true
+    },
+    {
+      "task": "Test offline reboot with daily weather cache",
+      "done": false
+    },
+    {
+      "task": "Charge battery before overnight run",
+      "done": false
+    }
+  ],
+  "project": [
+    {
+      "title": "PaperColor Desk Firmware",
+      "progress": "Checking",
+      "nextAction": "Run full offline regression after documentation freeze",
+      "subTasks": [
+        {
+          "task": "Non-blocking button state machine",
+          "done": true
+        },
+        {
+          "task": "Streaming SHA-256 manifest validation",
+          "done": true
+        },
+        {
+          "task": "CLI build script (optional)",
+          "done": false
+        }
+      ],
+      "notes": "Keep formal firmware single-task; defer timed wake-up to next milestone."
+    },
+    {
+      "title": "Embedded Linux Bring-Up",
+      "progress": "Todo",
+      "nextAction": "Flash OS image and verify SSH and gcc toolchain",
+      "notes": "Tracked in a separate repository."
+    }
+  ],
+  "journal": [
+    {
+      "catalogue": "Engineering Note",
+      "text": "E Ink physical refresh stays around 15 s even under partial updates. Avoid unnecessary redraws via per-page diffing and NVS header snapshots.\n\nAlways power off after the refresh finishes."
+    }
+  ]
+}

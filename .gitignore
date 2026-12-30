@@ -1,0 +1,16 @@
+# Local credentials and board-specific config (never commit)
+firmware/network_config.h
+
+# Build / filesystem / temporary artifacts
+firmware/mklittlefs.bin
+firmware/*.bin
+firmware/*.elf
+firmware/*.tmp
+firmware/data/*.tmp
+
+# Python / editor / OS junk
+tools/__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+Thumbs.db

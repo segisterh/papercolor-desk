@@ -1,0 +1,17 @@
+{
+  "epoch": 1,
+  "resources": {
+    "statusBoard": {
+      "revision": 1,
+      "path": "/status-board.json",
+      "size": 1445,
+      "sha256": "e426c28f8331524a44d6f867a3333b95ef40d484a7d29ae9c82fac995e29481b"
+    },
+    "wallpaper": {
+      "revision": 1,
+      "path": "/wallpaper.jpg",
+      "size": 29254,
+      "sha256": "7ff33137d4e6dfa4a71becf59e875772fbf1dc49ec301aa2f7464740bbadb242"
+    }
+  }
+}
